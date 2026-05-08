@@ -3,74 +3,74 @@
 <div align="center">
   <img src="assets/main/kfs.png" alt="KFS Logo" width="120">
   <h3><b>FCAI KFS Project Gallery</b></h3>
-  <p>منصة متكاملة ومتقدمة لتوثيق وعرض ابتكارات طلاب كلية الذكاء الاصطناعي</p>
+  <p>An integrated and advanced platform for documenting and displaying the innovations of Faculty of Artificial Intelligence students.</p>
 </div>
 
 ---
 
-## 📝 نظرة عامة (Overview)
-تعد منصة **AIKFS** الواجهة الرسمية لعرض وتوثيق مشاريع التخرج والأعمال الفصلية لطلاب كلية الذكاء الاصطناعي بجامعة كفر الشيخ. صُممت المنصة لتكون جسراً يربط بين إبداعات الطلاب وسوق العمل، موفرةً بيئة تفاعلية لعرض الأنظمة البرمجية، ابتكارات الهاردوير، والأنظمة المدمجة.
+## 📝 Overview
+The **AIKFS** platform is the official interface for displaying and documenting graduation projects and term work for students at the Faculty of Artificial Intelligence, Kafrelsheikh University. The platform is designed to be a bridge between student creativity and the labor market, providing an interactive environment to showcase software systems, hardware innovations, and embedded systems.
 
 ---
 
-## ✨ المميزات الرئيسية (Key Features)
-- **💎 تجربة مستخدم premium**: واجهة تعتمد على مفهوم الـ Glassmorphism مع دعم كامل للأنيميشن التفاعلي (AOS) والـ Responsive Design.
-- **🌍 دعم تعدد اللغات**: نظام ترجمة ديناميكي يدعم العربية، الإنجليزية، والألمانية.
-- **📊 نظام إحصائيات ذكي**: عرض حي لأعداد المشاريع والطلاب والجوائز المحققة.
-- **📥 نظام تقديم مشاريع مرن**: يتيح للطلاب رفع تفاصيل مشاريعهم، صور المعرض، روابط GitHub، وأعضاء الفريق.
-- **🛡️ أمان فائق**: حماية ضد SQL Injection عبر Prepared Statements، وتأمين الجلسات (Sessions Security)، ومعالجة XSS.
+## ✨ Key Features
+- **💎 Premium User Experience**: An interface based on the concept of Glassmorphism with full support for interactive animation (AOS) and Responsive Design.
+- **🌍 Multi-language Support**: A dynamic translation system supporting Arabic, English, and German.
+- **📊 Smart Statistics System**: Live display of the numbers of projects, students, and awards achieved.
+- **📥 Flexible Project Submission**: Allows students to upload their project details, gallery images, GitHub links, and team members.
+- **🛡️ High Security**: Protection against SQL Injection via Prepared Statements, Session Security, and XSS handling.
 
 ---
 
-## 🏗️ التصميم الهندسي وأنماط التصميم (Design Patterns)
-تم بناء المشروع باتباع منهجية **Clean Code** واستخدام أنماط تصميم تضمن القابلية للتوسع والصيانة:
+## 🏗️ Engineering Design & Design Patterns
+The project was built following the **Clean Code** methodology and using design patterns that ensure scalability and maintainability:
 
 ### 1. **Front Controller Pattern**
-تعمل الملفات الأساسية (مثل `index.php`, `projects.php`) كنقاط دخول موحدة تقوم بمعالجة المنطق البرمجي (Logic) قبل استدعاء الواجهة (View)، مما يسهل إدارة الطلبات.
+Core files (such as `index.php`, `projects.php`) act as unified entry points that process program logic before calling the view, making request management easier.
 
 ### 2. **Singleton Pattern (Database Management)**
-يتم استخدام ملف `config.php` لضمان وجود اتصال واحد وموحد بقاعدة البيانات عبر كائن PDO، مما يحسن من استهلاك الموارد ويمنع تكرار الاتصالات.
+The `config.php` file is used to ensure a single, unified connection to the database via a PDO object, which improves resource consumption and prevents redundant connections.
 
 ### 3. **Strategy Pattern (Language Localization)**
-تم فصل منطق اللغات في ملف `includes/lang.php` حيث يتم تبديل مصفوفة الترجمة `$t` ديناميكياً بناءً على حالة الجلسة أو اختيار المستخدم، مما يسهل إضافة لغات جديدة مستقبلاً دون تعديل الكود الأساسي.
+Language logic is separated in `includes/lang.php` where the translation array `$t` is switched dynamically based on the session state or user selection, making it easy to add new languages in the future without modifying the core code.
 
 ### 4. **Template Method Pattern**
-استخدام هيكلية موحدة للمكونات المتكررة (مثل الـ Navbar والـ Footer) عبر الصفحات، مما يضمن ثبات الهوية البصرية (Consistency) وسهولة التعديل المركزي.
+Using a unified structure for recurring components (such as the Navbar and Footer) across pages, ensuring consistency of visual identity and ease of central modification.
 
 ### 5. **Separation of Concerns (SoC)**
-تم فصل الإعدادات (config)، البيانات (db.sql)، المنطق (PHP blocks)، والتصميم (Tailwind CSS) لضمان سهولة الفهم والتطوير.
+Settings (config), data (db.sql), logic (PHP blocks), and design (Tailwind CSS) have been separated to ensure ease of understanding and development.
 
 ---
 
-## 💻 المكدس التقني (Tech Stack)
+## 💻 Tech Stack
 - **Frontend**: `HTML5`, `Tailwind CSS`, `JavaScript (ES6+)`, `AOS Library`, `FontAwesome`.
 - **Backend**: `PHP 8.x` (Pure PHP).
-- **Database**: `MySQL` مع محرك `PDO` للأمان والسرعة.
+- **Database**: `MySQL` with `PDO` engine for security and speed.
 - **Design Style**: `Glassmorphism UI`.
 
 ---
 
-## 👥 فريق العمل (Team Members)
-تم تطوير هذا المشروع بكل فخر بواسطة فريق من المبدعين:
+## 👥 Team Members
+This project was proudly developed by a team of innovators:
 
-| الاسم | الدور / التخصص |
+| Name | Role / Specialty |
 | :--- | :--- |
-| **جلال محمد زيدان** | Lead Developer & Software Architect |
-| **لبنى سعد صلاح** | UI/UX Designer & Frontend Developer |
-| **رضا بلال أبوزيد** | Backend Specialist & Database Manager |
-| **عبد الرحمن مصطفى حافظ** | Quality Assurance & Documentation |
+| **Galal Mohamed Zidan** | Lead Developer & Software Architect |
+| **Lobna Saad Salah** | UI/UX Designer & Frontend Developer |
+| **Abdelrahman Mostafa Hafez** | Backend Specialist & Database Manager |
+| **Reda Bilal Abou-Zeid** | Quality Assurance & Documentation |
 
 ---
 
-## 🛠️ التثبيت والتشغيل (Setup)
-1. قم باستنساخ المستودع أو تحميل الملفات.
-2. استورد ملف `db.sql` إلى خادم MySQL الخاص بك.
-3. قم بتعديل بيانات الاتصال في `config.php`.
-4. ابدأ الخادم (XAMPP / Laragon) وانطلق!
+## 🛠️ Setup
+1. Clone the repository or download the files.
+2. Import the `db.sql` file into your MySQL server.
+3. Modify the connection data in `config.php`.
+4. Start the server (XAMPP / Laragon) and enjoy!
 
 ---
 
 <div align="center">
-  <p>تم تطويره بحب لدعم مسيرة الابتكار في جامعة كفر الشيخ ❤️</p>
-  <b>جامعة كفر الشيخ - كلية الذكاء الاصطناعي 2026</b>
+  <p>Developed with love to support the journey of innovation at Kafrelsheikh University ❤️</p>
+  <b>Kafrelsheikh University - Faculty of Artificial Intelligence 2026</b>
 </div>
