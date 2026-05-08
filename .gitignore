@@ -1,0 +1,22 @@
+# PHP settings
+config.php
+error_log
+*.log
+
+# Uploads and temporary files
+uploads/*
+!uploads/.gitkeep
+assets/uploads/*
+!assets/uploads/.gitkeep
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Composer
+vendor/
+composer.lock
